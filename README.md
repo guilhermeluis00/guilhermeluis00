@@ -1,12 +1,12 @@
 # 👨‍💻 Luis Guilherme
 
-**`Desenvolvedor FullStack em Formação`**
+**`Desenvolvedor Backend em Formação`**
 
 Olá! Meu nome é Luis Guilherme e sou estudante de Desenvolvimento de Sistemas, apaixonado por tecnologia e programação. Atualmente, estou focado em me especializar no desenvolvimento backend, dedicando meus estudos à criação de APIs, modelagem de bancos de dados e construção de aplicações escaláveis e eficientes.
 
 Busco constantemente aprimorar minhas habilidades por meio de projetos práticos, explorando tecnologias como JavaScript, TypeScript, Node.js, Express e PostgreSQL. Acredito que a melhor forma de aprender é transformando teoria em prática, por isso estou sempre desenvolvendo novos projetos e enfrentando desafios que contribuam para meu crescimento como desenvolvedor.
 
-Meu objetivo é construir soluções robustas, organizadas e seguras, aplicando boas práticas de desenvolvimento de software. Estou em constante evolução, aprendendo algo novo a cada dia e me preparando para atuar profissionalmente como desenvolvedor Fullstack.
+Meu objetivo é construir soluções robustas, organizadas e seguras, aplicando boas práticas de desenvolvimento de software. Estou em constante evolução, aprendendo algo novo a cada dia e me preparando para atuar profissionalmente como desenvolvedor Backend.
 
 🚀 Transformando aprendizado em código todos os dias
 
